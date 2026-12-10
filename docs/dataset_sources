@@ -1,0 +1,15 @@
+## AWS Billing Dataset
+Name of Dataset = sample-aws-cur
+Download source = https://www.epifive.com/tools/cloud-cost-optimizer?          utm_source=chatgpt.com
+File format = CSV
+Number of records = 571
+Number of columns = 15
+
+
+
+## AZURE Billing Dataset
+Name of Dataset = sample-azure-cost-export
+Download source = https://www.epifive.com/tools/cloud-cost-optimizer?          utm_source=chatgpt.com
+File format = CSV
+Number of records = 581
+Number of columns = 15
