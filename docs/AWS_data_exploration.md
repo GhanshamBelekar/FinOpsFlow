@@ -29,3 +29,14 @@
 - Highest Cost Service: Amazon EC2
 - Second Highest Cost Service: Amazon S3
 - Third Highest Cost Service: Amazon CloudWatch
+
+## Key Observations
+
+- Amazon EC2 contributes the highest share of AWS expenditure.
+- Amazon S3 is the second-largest cost contributor.
+- Amazon CloudWatch also accounts for a significant portion of the total expenditure.
+- Production accounts for the majority of environment-tagged expenditure.
+- Missing values are mainly present in resource names, environment tags, resource IDs, usage types, pricing terms, and region   information
+- No duplicate records were identified.
+- The dataset contains Usage and Tax billing records.
+- OnDemand is the pricing term for records where pricing information is available.
