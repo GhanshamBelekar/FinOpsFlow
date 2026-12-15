@@ -64,12 +64,12 @@ def main():
   
 
     # AWS file paths
-    aws_csv = "../datasets/processed/aws_billing_cleaned.csv"
-    aws_parquet = "../datasets/processed/aws_billing.parquet"
+    aws_csv = "datasets/processed/aws_billing_cleaned.csv"
+    aws_parquet = "datasets/processed/aws_billing.parquet"
 
     # Azure file paths
-    azure_csv = "../datasets/processed/azure_billing_cleaned.csv"
-    azure_parquet = "../datasets/processed/azure_billing.parquet"
+    azure_csv = "datasets/processed/azure_billing_cleaned.csv"
+    azure_parquet = "datasets/processed/azure_billing.parquet"
 
     # Convert AWS dataset
     convert_to_parquet(aws_csv, aws_parquet)
