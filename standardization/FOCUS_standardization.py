@@ -95,9 +95,9 @@ def standardize_aws_data(aws):
     return focus
 
 
-# =====================================================
-# 4. STANDARDIZE AZURE DATA
-# =====================================================
+
+#  Standarize AZURE Data
+
 
 def standardize_azure_data(azure):
 
@@ -108,8 +108,7 @@ def standardize_azure_data(azure):
     # Provider name
     focus["ProviderName"] = "Azure"
 
-    # Billing account ID
-    # SubscriptionName is not a subscription ID.
+  
     focus["BillingAccountId"] = pd.NA
 
     # Preserve subscription name separately
@@ -137,8 +136,7 @@ def standardize_azure_data(azure):
         utc=True
     )
 
-    # Charge period end
-    # Not available in the current source columns
+   
     focus["ChargePeriodEnd"] = pd.NaT
 
     # Billed cost
@@ -147,8 +145,7 @@ def standardize_azure_data(azure):
         errors="coerce"
     )
 
-    # Effective cost
-    # Not separately available in the current source columns
+
     focus["EffectiveCost"] = pd.NA
 
     print("Azure standardization completed!")
@@ -156,9 +153,9 @@ def standardize_azure_data(azure):
     return focus
 
 
-# =====================================================
-# 5. VALIDATE FOCUS DATA
-# =====================================================
+
+#   Validate FOCUS Data
+
 
 def validate_focus_data(df, dataset_name):
 
@@ -321,6 +318,6 @@ def main():
     
 
 
-# Execute main function
+
 if __name__ == "__main__":
     main()
