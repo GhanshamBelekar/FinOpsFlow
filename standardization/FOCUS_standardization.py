@@ -77,6 +77,8 @@ def standardize_aws_data(aws):
         errors="coerce"
     )
 
+    focus["UsageAmount"] = aws["lineItem/UsageAmount"]
+
    
     if "lineItem/NetUnblendedCost" in aws.columns:
         focus["EffectiveCost"] = pd.to_numeric(
@@ -147,6 +149,8 @@ def standardize_azure_data(azure):
 
 
     focus["EffectiveCost"] = pd.NA
+
+    focus["UsageAmount"] = azure["Quantity"]
 
     print("Azure standardization completed!")
 
@@ -263,7 +267,7 @@ def save_focus_data(aws_focus, azure_focus, cloud_data):
     
 
     # Storing combined FOCUS data
-    cloud_data.to_parquet("datasets/processed/combined_focus.parquet"),
+    cloud_data.to_parquet("datasets/processed/cloud_costs_focus.parquet"),
         
   
 

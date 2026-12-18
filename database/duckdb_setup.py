@@ -4,7 +4,7 @@ con = duckdb.connect("finopsflow.duckdb")
 
 # con.execute("DROP VIEW IF EXISTS aws_billing")
 # con.execute("DROP VIEW IF EXISTS azure_billing")
-# con.execute("DROP VIEW IF EXISTS cloud_cost")
+# con.execute("DROP TABLE IF EXISTS cloud_cost")
 # print("Old billing views removed!")
 
 
@@ -88,10 +88,6 @@ print(con.execute(""" SELECT * FROM cloud_cost WHERE ProviderName = 'Azure' LIMI
 
 # # Separate the queries
 # query_list = queries.split(";")
-
-
-
-
 
 
 # # Execute each query one by one

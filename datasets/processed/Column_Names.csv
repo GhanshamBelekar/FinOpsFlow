@@ -1,0 +1,6 @@
+ProviderName,BillingAccountID,ServiceName,ServiceCategory,BillingCurrency,ChargePeriodStart,ChargePeriodEnd,BilledCost,EffectiveCost,BillingAccountId_1,BillingAccountName
+AWS,111122223333.0,AmazonEC2,,USD,2026-09-01 05:30:00+05:30,,4.705965,,,
+AWS,111122223333.0,AmazonEC2,,USD,2026-09-01 05:30:00+05:30,,4.720582,,,
+AWS,111122223333.0,AmazonEC2,,USD,2026-09-01 05:30:00+05:30,,2.211933,,,
+AWS,111122223333.0,AmazonEC2,,USD,2026-09-01 05:30:00+05:30,,8.257444,,,
+AWS,111122223333.0,AmazonRDS,,USD,2026-09-01 05:30:00+05:30,,5.743381,,,
