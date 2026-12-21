@@ -1,0 +1,35 @@
+name: 'finopsflow_analytics'
+
+version: '1.0.0'
+
+config-version: 2
+
+profile: 'finopsflow_analytics'
+
+model-paths: ["models"]
+
+analysis-paths: ["analyses"]
+
+test-paths: ["tests"]
+
+macro-paths: ["macros"]
+
+seed-paths: ["seeds"]
+
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  finopsflow_analytics:
+
+    staging:
+      +materialized: view
+
+    intermediate:
+      +materialized: view
+
+    marts:
+      +materialized: table

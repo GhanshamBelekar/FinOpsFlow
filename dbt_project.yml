@@ -1,0 +1,17 @@
+
+name: finopsflow_analytics
+
+version: '1.0.0'
+
+config-version: 2
+
+profile: finopsflow_analytics
+
+model-paths: ["models"]
+
+models:
+  finopsflow_analytics:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
