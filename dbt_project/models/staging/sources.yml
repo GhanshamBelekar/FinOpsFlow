@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: finopsflow_source
+
+    schema: main
+
+    tables:
+      - name: cloud_cost
