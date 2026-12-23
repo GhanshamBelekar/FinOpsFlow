@@ -1,13 +1,19 @@
+
 version: 2
 
 models:
   - name: stg_cloud_costs
-    description: "Staging model for AWS and Azure billing data."
+    description: "Staging model for standardized AWS and Azure billing data."
+
     columns:
       - name: ProviderName
         data_tests:
           - not_null
 
       - name: BillingCurrency
+        data_tests:
+          - not_null
+
+      - name: ChargePeriodStart
         data_tests:
           - not_null
