@@ -1,0 +1,9 @@
+ProviderName,Department,BillingCurrency,TotalAllocatedCost
+AWS,Data Analytics,USD,1066.96
+AWS,DevOps,USD,982.46
+AWS,Development,USD,1776.19
+AWS,Production,USD,1212.83
+Azure,Data Analytics,INR,66973.49
+Azure,Migration,INR,17330.49
+Azure,Networking,INR,12229.59
+Azure,Production,INR,110158.48

@@ -1,0 +1,19 @@
+ProviderName,ServiceName,ServiceCategory,BillingCurrency,TotalCost
+Azure,Dv5/DSv5 Series,Virtual Machines,INR,40846.960000000014
+Azure,Analytics Logs,Log Analytics,INR,35024.08
+Azure,General Block Blob v2,Storage,INR,31949.41000000001
+Azure,Fsv2 Series,Virtual Machines,INR,21235.84
+Azure,Rtn Preference: MGN,Bandwidth,INR,17330.49
+Azure,Premium v3 Plan,Azure App Service,INR,16801.33
+Azure,Premium SSD Managed Disks,Storage,INR,14524.409999999996
+Azure,General Purpose - Compute Gen5,SQL Database,INR,14244.920000000004
+Azure,NAT Gateway,NAT Gateway,INR,11927.330000000002
+AWS,AmazonEC2,,USD,2816.9166630000004
+Azure,Standard HDD Managed Disks,Storage,INR,2107.8
+AWS,AmazonS3,,USD,1066.9633239999998
+AWS,AmazonCloudWatch,,USD,971.6560910000005
+Azure,Bsv2 Series,Virtual Machines,INR,397.22
+Azure,IP Addresses,Virtual Network,INR,302.26000000000005
+AWS,AmazonRDS,,USD,172.19371200000003
+AWS,AmazonVPC,,USD,10.793287000000005
+Azure,Esv5 Series,Virtual Machines,INR,0.0
